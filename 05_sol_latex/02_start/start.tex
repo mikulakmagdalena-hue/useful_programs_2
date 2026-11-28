@@ -1,0 +1,100 @@
+\documentclass[12pt,a4paper,fleqn]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+
+\usepackage[normalem]{ulem} 
+\usepackage{hyperref}       
+\usepackage{minted}         
+
+\setlength{\parindent}{0pt}
+\setlength{\mathindent}{0pt}
+
+\begin{document}
+\raggedright 
+
+\section*{Fizyka}
+\vspace{-0.8em}
+\hrule
+\vspace{1em}
+
+\subsubsection*{Ładunek i materia}
+
+\textbf{Zgodnie z wynikami} najprostszych \textit{doświadczeń} można \sout{uważać}, że
+\[
+F_e=\frac{1}{4\pi\epsilon_0}\frac{q_1 q_2}{r^2}
+\]
+natomiast natężenie to $i=\frac{q}{t}$. Nie można zapominać, iż $x=\frac{-b\pm \sqrt{\Delta}}{2a}$.
+
+\subsubsection*{Budowa atomu}
+
+Bohr przyjął wprowadzony przez Ernesta Rutherforda model atomu, według którego elektron krąży wokół jądra jako naładowany punkt materialny, przyciągany przez jądro \textbf{siłami elektrycznymi}.
+
+Model atomu Rutherforda nie przewidywał dyskretnego charakteru widma promieniowania wysyłanego przez atomy oraz nie wyjaśniał ich stabilności. Niels Bohr \textit{usunął tę} trudność proponując model atomu oparty na dwóch nowych postulatach, sprzecznych z klasyczną elektrodynamiką. Dzięki temu jednak zdołał wyjaśnić pojawianie się linii widmowych gazowego wodoru oraz wyprowadził wzory, pozwalające teoretycznie obliczać długości fal promieniowania elektromagnetycznego emitowanego przez wodór.
+
+Zgodnie z modelem atomu Bohra wyszczególniamy owe cząstki:
+\begin{itemize}
+    \item proton
+    \item elektron
+    \item neutron
+\end{itemize}
+
+\begin{table}[h]
+    \begin{tabular}{c c l l}
+        \hline
+        Symbol & Jednostka & Nazwa & Dział Fizyki \\
+        \hline
+        $q$ & $\mathrm{C}$ & Ilość ładunku & Elektromagnetyzm \\
+        $F$ & $\mathrm{N}$ & Siła & Mehchanika \\
+        \hline
+    \end{tabular}
+    \caption{Wybrane wielkości fizyczne.}
+    \label{tab:wielkosci}
+\end{table}
+
+\begin{enumerate}
+    \item Prawo Columba
+    \item Prawo Ampera
+    \item Prawo Maxwella
+\end{enumerate}
+
+\begin{itemize}
+    \item[$\boxtimes$] Siła Grawitacyjna
+    \item[$\square$] Siła jądrowa
+    \item[$\boxtimes$] siła magnetyczna
+\end{itemize}
+
+\href{http://colab.research.google.com/}{Google Colab}
+
+\[
+a^2 + b^2 = c^2
+\]
+
+\[
+E = mc^2
+\]
+
+\[
+e^{i\pi} + 1 = 0
+\]
+
+\begin{minted}{python}
+x=input("podaj liczbę A")
+print(x)
+\end{minted}
+
+\[
+-1 \leq \sin(\beta) \leq 1
+\]
+
+\begin{figure}[h]
+    \includegraphics[width=0.7\textwidth]{wykres.png}
+    \caption{Wykres}
+    \label{fig:wykres}
+\end{figure}
+
+\end{document}
