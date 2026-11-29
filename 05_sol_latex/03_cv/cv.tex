@@ -1,0 +1,160 @@
+\documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
+
+% Nieco mniejsze marginesy, aby całe CV zmieściło się na 1 stronie
+\geometry{left=1.2cm,right=1.2cm,top=1.1cm,bottom=1.1cm}
+
+% Kodowanie i język polski (zgodnie z notatkami prowadzącego)
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+
+% Pakiety matematyczne i graficzne z notatek prowadzącego
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+
+% Pakiet do układu dwukolumnowego wykorzystywany przez szablon AltaCV
+\usepackage{paracol}
+
+% Konfiguracja czcionek szablonu AltaCV (z pełną obsługą polskich znaków)
+\usepackage[rm]{roboto}
+\usepackage[defaultsans]{lato}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Paleta kolorów dokumentu
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\definecolor{DarkPastelRed}{HTML}{450808}
+\definecolor{PastelRed}{HTML}{8F0D0D}
+\definecolor{GoldenEarth}{HTML}{E7D192}
+
+\colorlet{name}{black}
+\colorlet{tagline}{PastelRed}
+\colorlet{heading}{DarkPastelRed}
+\colorlet{headingrule}{GoldenEarth}
+\colorlet{subheading}{PastelRed}
+\colorlet{accent}{PastelRed}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+% Style nagłówków i punktorów w AltaCV
+\renewcommand{\namefont}{\Huge\rmfamily\bfseries}
+\renewcommand{\personalinfofont}{\footnotesize}
+\renewcommand{\cvsectionfont}{\LARGE\rmfamily\bfseries}
+\renewcommand{\cvsubsectionfont}{\large\bfseries}
+\renewcommand{\cvItemMarker}{{\small\textbullet}}
+\renewcommand{\cvRatingMarker}{\faCircle}
+
+\begin{document}
+
+% --- NAGŁÓWEK CV ---
+\name{Tony Stark}
+\tagline{Dyrektor ds. Badań i Rozwoju (Chief R\&D Officer) | Architekt Systemów AI i Energetyki}
+
+% Grafika z paczki szablonu
+\photoR{2.3cm}{tonystark}
+
+\personalinfo{%
+  \email{t.stark@starkindustries.com}
+  \phone{+1 (212) 555-0199}
+  \location{Malibu / Nowy Jork, USA}
+  \homepage{starkindustries.com}
+  \linkedin{tony-stark-rd}
+  \github{jarvis-core-ai}
+}
+
+\makecvheader
+
+% --- TREŚĆ CV W UKŁADZIE DWUKOLUMNOWYM (60% / 40%) ---
+\columnratio{0.6}
+\begin{paracol}{2}
+
+% ==================== LEWA KOLUMNA ====================
+\cvsection{Doświadczenie zawodowe}
+
+\cvevent{Dyrektor Generalny i Główny Architekt Technologii}{Stark Industries}{2008 -- obecnie}{Nowy Jork, USA}
+\begin{itemize}
+    \item Transformacja strategiczna koncernu z sektora zbrojeniowego w globalnego lidera \textbf{czystej energii}, robotyki autonomicznej oraz technologii medycznych.
+    \item Kierowanie zespołem ponad 1200 inżynierów i fizyków w laboratoriach badawczo-rozwojowych w Malibu oraz Nowym Jorku.
+    \item Komercjalizacja bezemisyjnych źródeł zasilania opartych na technologii reaktora łukowego, redukująca koszty operacyjne o 78\%.
+\end{itemize}
+
+\divider
+
+\cvevent{Główny Inżynier Systemów Obronnych i AI}{Inicjatywa Avengers}{2012 -- 2023}{Nowy Jork, USA}
+\begin{itemize}
+    \item Projektowanie i wdrażanie zintegrowanych systemów łączności satelitarnej, telemetrii w czasie rzeczywistym oraz wsparcia taktycznego.
+    \item Budowa autonomicznych egzoszkieletów ratowniczych (seria \textit{Iron Legion}) oraz systemów wczesnego reagowania kryzysowego.
+\end{itemize}
+
+\divider
+
+\cvevent{Kierownik Działu Badań nad Energią Czystą}{Stark Energy Labs}{2002 -- 2008}{Malibu, USA}
+\begin{itemize}
+    \item Prowadzenie badań nad wysokotemperaturową plazmą oraz miniaturyzacją układów magnetycznego uwięzienia energii.
+    \item Optymalizacja algorytmów predykcyjnych i systemów awioniki nowej generacji.
+\end{itemize}
+
+\cvsection{Kluczowe projekty badawcze}
+
+\cvevent{Miniaturowy Reaktor Łukowy (Mark I -- LXXXV)}{Autorski projekt R\&D}{2008 -- 2023}{Malibu, USA}
+\begin{itemize}
+    \item Opracowanie przenośnego źródła energii o gęstości mocy $P > 8\ \mathrm{GJ/s}$ oraz sprawności konwersji $\eta \approx 99{,}4\%$ (zgodnie z bilansem $E = mc^2$).
+    \item Zastąpienie rdzenia palladowego nowym, nietoksycznym izotopem syntetyzowanym w akceleratorze cząstek.
+\end{itemize}
+
+\divider
+
+\cvevent{System Sztucznej Inteligencji J.A.R.V.I.S. / F.R.I.D.A.Y.}{Architektura neuronowa i automatyzacja}{2010 -- obecnie}{Chmura rozproszona}
+\begin{itemize}
+    \item Stworzenie wielomodalnego asystenta AI zarządzającego infrastrukturą laboratoriów, symulacjami CFD oraz cyberbezpieczeństwem.
+\end{itemize}
+
+% ==================== PRAWA KOLUMNA ====================
+\switchcolumn
+
+\cvsection{Profil zawodowy}
+Wizjoner technologiczny, fizyk i inżynier z ponad 20-letnim doświadczeniem w przekuwaniu przełomowych koncepcji naukowych w gotowe produkty. Specjalizuję się w szybkiej iteracji prototypów, sztucznej inteligencji oraz zrównoważonej energetyce.
+
+\cvsection{Osiągnięcia i patenty}
+
+\cvachievement{\faTrophy}{Nagroda Apogee za Innowacje}{Wyróżnienie za przełom w inżynierii lotniczej i robotyce autonomicznej.}
+
+\divider
+
+\cvachievement{\faCertificate}{Ponad 140 patentów międzynarodowych}{W dziedzinie czystej energii, nanotechnologii i materiałów kompozytowych.}
+
+\divider
+
+\cvachievement{\faAtom}{Synteza nowego pierwiastka}{Odkrycie i stabilizacja pierwiastka zasilającego reaktory nowej generacji.}
+
+\cvsection{Umiejętności}
+
+\cvtag{Fizyka plazmowa}
+\cvtag{Sztuczna inteligencja}
+\cvtag{Nanotechnologia}
+\cvtag{Robotyka}
+\cvtag{Python / C++}
+\cvtag{Zarządzanie R\&D}
+\cvtag{Symulacje numeryczne}
+
+\medskip
+
+\cvskill{Architektura systemów AI}{5}
+\cvskill{Energetyka i fizyka jądrowa}{5}
+\cvskill{Inżynieria materiałowa}{5}
+\cvskill{Zarządzanie kryzysowe}{4}
+
+\cvsection{Wykształcenie}
+
+\cvevent{Mgr inż. Elektrotechniki i Fizyki}{Massachusetts Institute of Technology (MIT)}{1984 -- 1987}{Cambridge, USA}
+\textit{Ukończone z wyróżnieniem summa cum laude w wieku 17 lat.}
+
+\cvsection{Języki obce}
+
+\cvskill{Angielski (ojczysty)}{5}
+\cvskill{Francuski}{4}
+\cvskill{Włoski}{3}
+
+\end{paracol}
+
+\end{document}
